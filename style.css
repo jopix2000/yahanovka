@@ -1,0 +1,54 @@
+/* Авторство за DeepSeek V3.2 */
+/* Задаем фоновое изображение на всю страницу */
+body {
+    background-image: url('https://images.hdqwalls.com/wallpapers/the-nun-movie-4k-fz.jpg'); /* Замените ссылку на свой фон */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Roboto Slab', serif; /* Используем подключенный шрифт */
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Контейнер для центрирования контента */
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.85); /* Полупрозрачный белый фон */
+    padding: 3rem;
+    border-radius: 20px;
+    max-width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Стиль для отображаемой фразы */
+#phraseDisplay {
+    font-size: 1.8rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+/* Стиль для кнопки */
+#generateBtn {
+    background-color: #4a6fa5; /* Цвет кнопки */
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Roboto Slab', serif;
+}
+
+#generateBtn:hover {
+    background-color: #385d8a;
+    transform: scale(1.05);
+}
